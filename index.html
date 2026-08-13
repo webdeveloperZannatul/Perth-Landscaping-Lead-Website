@@ -1,0 +1,1972 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dawson Landscaping &amp; Maintenance | Premium Perth Landscapers</title>
+<meta name="description" content="Dawson Landscaping & Maintenance design and build exceptional outdoor spaces across Perth, WA. Landscape design, construction, paving, gardens and ongoing care.">
+<link rel="icon" href="https://i.postimg.cc/9fZbhDBD/jake-logo-02.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#E6E6BF;
+  --cream-soft:#F3F2E4;
+  --cream-deep:#d8d8ad;
+  --olive:#363815;
+  --olive-deep:#24260e;
+  --olive-mid:#4a4d22;
+  --gold:#E5B117;
+  --gold-deep:#c9970f;
+  --muted:#859037;
+  --muted-soft:#9aa84a;
+  --white:#FFFEF8;
+  --ink:#1c1d12;
+  --ink-soft:#3d3e30;
+  --line:rgba(54,56,21,.12);
+  --header-h:84px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{
+  font-family:'Outfit',sans-serif;
+  font-size:17px;
+  line-height:1.7;
+  color:var(--ink);
+  background:var(--white);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+::selection{background:var(--gold);color:var(--olive)}
+.page{display:none}
+.page.active{display:block}
+.container{width:min(1280px,calc(100% - 64px));margin:0 auto}
+.container-wide{width:min(1440px,calc(100% - 64px));margin:0 auto}
+
+/* Typography */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
+.eyebrow.light{color:var(--cream)}
+.eyebrow.gold{color:var(--gold)}
+h1,h2,h3,h4{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.02em;color:var(--olive);line-height:1.12}
+h1{font-size:clamp(40px,5.4vw,68px)}
+h2{font-size:clamp(34px,4.2vw,56px)}
+h3{font-size:clamp(24px,2.4vw,34px)}
+.lede{font-size:18px;line-height:1.75;color:var(--ink-soft);max-width:540px}
+.serif-italic{font-family:'Fraunces',serif;font-style:italic;font-weight:400}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 28px;border:1.5px solid transparent;cursor:pointer;
+  font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  transition:all .35s var(--ease);white-space:nowrap;
+}
+.btn-gold{background:var(--gold);color:var(--olive);border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold-deep);border-color:var(--gold-deep);transform:translateY(-2px);box-shadow:0 10px 28px rgba(229,177,23,.28)}
+.btn-olive{background:var(--olive);color:var(--cream);border-color:var(--olive)}
+.btn-olive:hover{background:var(--olive-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,254,248,.45)}
+.btn-ghost:hover{background:var(--white);color:var(--olive);border-color:var(--white)}
+.btn-ghost-dark{background:transparent;color:var(--olive);border-color:var(--olive)}
+.btn-ghost-dark:hover{background:var(--olive);color:var(--cream)}
+.btn-line{background:transparent;color:var(--olive);border:none;padding:0 0 6px;border-bottom:1.5px solid var(--gold);border-radius:0}
+.btn-line:hover{letter-spacing:.18em}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:1000;
+  height:var(--header-h);
+  background:rgba(230,230,191,.94);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(54,56,21,.08);
+}
+.header-inner{
+  height:100%;width:min(1440px,calc(100% - 40px));margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+}
+.brand-logo{display:flex;align-items:center;flex-shrink:0}
+.brand-logo img{height:62px;width:auto;display:block}
+.nav-desktop{display:flex;align-items:center;gap:26px}
+.nav-desktop a{
+  font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--olive);
+  position:relative;padding:4px 0;
+}
+.nav-desktop a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:1.5px;width:0;background:var(--gold);
+  transition:width .3s var(--ease);
+}
+.nav-desktop a:hover::after,.nav-desktop a.active::after{width:100%}
+.header-actions{display:flex;align-items:center;gap:18px}
+.header-phone{
+  display:flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--olive);white-space:nowrap;
+}
+.header-phone svg{width:16px;height:16px}
+.header-cta{padding:13px 20px}
+.menu-toggle{
+  display:none;width:44px;height:44px;border:0;background:transparent;cursor:pointer;position:relative;
+}
+.menu-toggle span{
+  display:block;width:22px;height:1.5px;background:var(--olive);margin:6px auto;transition:.3s;
+}
+.menu-toggle.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+.mobile-nav{
+  position:fixed;inset:0;background:var(--olive-deep);z-index:999;
+  display:flex;flex-direction:column;padding:110px 36px 40px;
+  transform:translateX(100%);transition:transform .45s var(--ease);
+}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav a{
+  font-family:'Fraunces',serif;font-size:34px;color:var(--cream);padding:8px 0;
+  border-bottom:1px solid rgba(230,230,191,.1);
+}
+.mobile-nav .m-meta{margin-top:auto;display:flex;flex-direction:column;gap:16px;padding-top:32px}
+.mobile-nav .m-phone{color:var(--gold);font-size:18px;font-weight:600;border:0}
+
+/* Hero */
+.home-hero{
+  position:relative;min-height:80vh;height:calc(100vh - var(--header-h));
+  max-height:920px;overflow:hidden;display:flex;align-items:center;
+  color:var(--white);
+}
+.home-hero .hero-bg{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(105deg, rgba(36,38,14,.88) 0%, rgba(54,56,21,.62) 42%, rgba(54,56,21,.18) 100%),
+    url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=85') center/cover no-repeat;
+  transform:scale(1.04);
+  animation:heroZoom 18s ease-out forwards;
+}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-content{position:relative;z-index:2;padding:72px 0 80px;width:min(1280px,calc(100% - 64px));margin:0 auto}
+.hero-logo{height:92px;width:auto;margin-bottom:28px;filter:drop-shadow(0 8px 20px rgba(0,0,0,.25))}
+.home-hero h1{color:var(--white);max-width:740px;margin-bottom:22px}
+.home-hero .lede{color:rgba(230,230,191,.88);max-width:520px;margin-bottom:36px}
+.hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:22px}
+.hero-phone{
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--cream);font-size:15px;font-weight:500;letter-spacing:.03em;
+}
+.hero-phone span{color:var(--gold);font-weight:600}
+.scroll-hint{
+  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:var(--cream);font-size:10px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;
+}
+.scroll-hint i{width:1px;height:36px;background:linear-gradient(var(--gold),transparent);display:block}
+
+/* Trust */
+.trust-strip{background:var(--cream);border-bottom:1px solid var(--line)}
+.trust-grid{
+  display:grid;grid-template-columns:repeat(5,1fr);
+}
+.trust-item{
+  padding:28px 18px;text-align:center;
+  border-right:1px solid rgba(54,56,21,.1);
+}
+.trust-item:last-child{border-right:0}
+.trust-item strong{
+  display:block;font-family:'Fraunces',serif;font-size:28px;font-weight:500;color:var(--olive);line-height:1;
+  margin-bottom:6px;
+}
+.trust-item span{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+
+/* Sections */
+.section{padding:108px 0}
+.section-head{max-width:640px;margin-bottom:56px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head.center .eyebrow{justify-content:center}
+.section-head h2{margin-bottom:16px}
+.section.olive{background:var(--olive);color:var(--cream)}
+.section.olive h2,.section.olive h3{color:var(--cream)}
+.section.cream{background:var(--cream-soft)}
+.section.muted-olive{background:#4d5320;color:var(--cream)}
+
+/* Split live */
+.live-split{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:center}
+.live-visual{position:relative}
+.live-visual img{width:100%;height:620px;object-fit:cover}
+.live-frame{
+  position:absolute;top:24px;left:24px;right:-18px;bottom:-18px;
+  border:1px solid var(--gold);pointer-events:none;z-index:0;
+}
+.live-visual img{position:relative;z-index:1}
+.live-caption{
+  position:absolute;bottom:28px;left:28px;z-index:2;
+  background:var(--olive);color:var(--cream);padding:14px 18px;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+}
+.live-copy h2{margin-bottom:20px}
+.live-copy .lede{margin-bottom:28px}
+.live-points{display:flex;flex-direction:column;gap:18px;margin:32px 0 36px}
+.live-point{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.live-num{font-family:'Fraunces',serif;font-size:22px;color:var(--gold);line-height:1.2}
+.live-point h4{font-family:'Outfit',sans-serif;font-size:15px;font-weight:600;letter-spacing:.02em;margin-bottom:2px}
+.live-point p{font-size:15px;color:var(--ink-soft);line-height:1.55}
+
+/* Services bento */
+.bento{
+  display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:220px;gap:14px;
+}
+.svc-tile{
+  position:relative;overflow:hidden;cursor:pointer;background:var(--olive);
+}
+.svc-tile img{width:100%;height:100%;object-fit:cover;opacity:.72;transition:transform .8s var(--ease),opacity .5s}
+.svc-tile:hover img{transform:scale(1.06);opacity:.5}
+.svc-tile .svc-info{
+  position:absolute;inset:auto 0 0 0;padding:22px 24px;
+  background:linear-gradient(transparent,rgba(24,26,8,.82));
+  color:var(--white);z-index:2;
+}
+.svc-tile h3{color:var(--white);font-size:26px;margin-bottom:4px}
+.svc-tile p{font-size:13px;color:rgba(230,230,191,.8);max-width:280px}
+.svc-tile .go{
+  position:absolute;top:18px;right:18px;z-index:2;
+  width:36px;height:36px;border:1px solid rgba(230,230,191,.35);
+  display:flex;align-items:center;justify-content:center;color:var(--gold);
+  transition:.3s;
+}
+.svc-tile:hover .go{background:var(--gold);color:var(--olive);border-color:var(--gold)}
+.svc-wide{grid-column:span 7;grid-row:span 2}
+.svc-mid{grid-column:span 5;grid-row:span 2}
+.svc-sm{grid-column:span 3;grid-row:span 1}
+.svc-sm h3{font-size:20px}
+.svc-sm .svc-info{padding:16px 18px}
+
+/* Before after */
+.ba-wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.ba-slider{
+  position:relative;height:560px;overflow:hidden;user-select:none;cursor:ew-resize;
+  box-shadow:0 30px 60px rgba(54,56,21,.18);
+}
+.ba-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-after{z-index:1}
+.ba-before-clip{position:absolute;inset:0;width:52%;overflow:hidden;z-index:2}
+.ba-handle{
+  position:absolute;top:0;bottom:0;left:52%;width:2px;background:var(--gold);z-index:3;
+  transform:translateX(-50%);
+}
+.ba-handle::after{
+  content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--olive);
+  box-shadow:0 8px 20px rgba(0,0,0,.2);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23363815' stroke-width='1.6'%3E%3Cpath d='M7 4 L3 10 L7 16M13 4 L17 10 L13 16'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:center;
+}
+.ba-tag{
+  position:absolute;top:20px;z-index:4;
+  background:var(--olive);color:var(--cream);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;padding:8px 12px;font-weight:600;
+}
+.ba-tag.before{left:20px}
+.ba-tag.after{right:20px}
+.ba-copy h2{margin-bottom:18px}
+.ba-stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:32px 0}
+.ba-stat{padding:18px 0;border-top:1px solid var(--line)}
+.ba-stat strong{display:block;font-family:'Fraunces',serif;font-size:30px;color:var(--olive)}
+.ba-stat span{font-size:13px;color:var(--ink-soft)}
+
+/* Projects */
+.proj-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.proj-card{position:relative;overflow:hidden;cursor:pointer}
+.proj-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.proj-card:hover img{transform:scale(1.05)}
+.proj-card.featured{grid-row:span 2}
+.proj-meta{
+  position:absolute;inset:auto 0 0 0;padding:28px 26px;
+  background:linear-gradient(transparent,rgba(24,26,8,.88));color:var(--white);
+}
+.proj-meta .loc{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.proj-meta h3{color:var(--white);font-size:26px}
+.proj-card.featured .proj-meta h3{font-size:36px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filter-btn{
+  background:transparent;border:1px solid var(--line);color:var(--olive);
+  padding:8px 16px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;
+  transition:.25s;
+}
+.filter-btn.active,.filter-btn:hover{background:var(--olive);color:var(--cream);border-color:var(--olive)}
+
+/* Process */
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.process-card{position:relative}
+.process-card img{width:100%;height:280px;object-fit:cover;margin-bottom:24px}
+.process-card .step{
+  font-family:'Fraunces',serif;font-size:64px;line-height:1;color:var(--gold);opacity:.9;margin-bottom:8px;
+}
+.process-card h3{margin-bottom:10px}
+.process-card p{color:var(--ink-soft);font-size:16px}
+.process-arrow{
+  position:absolute;top:120px;right:-22px;color:var(--gold);font-size:28px;z-index:2;
+}
+
+/* Testimonials */
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.t-card{
+  background:var(--white);padding:36px 32px 32px;border-top:3px solid var(--gold);
+  box-shadow:0 10px 40px rgba(54,56,21,.06);
+}
+.t-card blockquote{
+  font-family:'Fraunces',serif;font-size:22px;line-height:1.4;color:var(--olive);
+  margin-bottom:28px;font-weight:400;
+}
+.t-who{display:flex;align-items:center;gap:14px}
+.t-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.t-who strong{display:block;font-size:14px;color:var(--olive)}
+.t-who span{font-size:12px;color:var(--muted);letter-spacing:.04em}
+
+/* Areas home */
+.areas-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.suburb-cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin:28px 0 32px}
+.suburb-cols li{list-style:none;font-size:15px;padding:6px 0;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+.suburb-cols li::before{content:"";display:inline-block;width:6px;height:6px;background:var(--gold);margin-right:10px;vertical-align:middle}
+.areas-visual{position:relative}
+.areas-visual img{width:100%;height:560px;object-fit:cover}
+.areas-badge{
+  position:absolute;bottom:-24px;left:-24px;background:var(--gold);color:var(--olive);
+  padding:22px 26px;max-width:220px;
+}
+.areas-badge strong{display:block;font-family:'Fraunces',serif;font-size:32px;line-height:1}
+.areas-badge span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+
+/* FAQ */
+.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;cursor:pointer;
+  padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;
+  font-size:17px;font-weight:500;color:var(--olive);
+}
+.faq-q span.icon{font-size:22px;color:var(--gold);flex-shrink:0;transition:.3s}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 40px 22px 0;color:var(--ink-soft);font-size:16px}
+.faq-item.open .faq-a{display:block}
+
+/* Photo CTA */
+.photo-cta{
+  position:relative;min-height:480px;display:flex;align-items:center;
+  background:
+    linear-gradient(90deg,rgba(36,38,14,.82),rgba(54,56,21,.35)),
+    url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2200&q=80') center/cover no-repeat;
+  color:var(--white);
+}
+.photo-cta h2{color:var(--white);max-width:640px;margin:12px 0 20px}
+.photo-cta p{color:rgba(230,230,191,.88);max-width:460px;margin-bottom:28px}
+
+/* Quote band */
+.quote-band{background:var(--olive);color:var(--cream);padding:88px 0}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.quote-band h2{color:var(--cream);margin-bottom:16px}
+.quote-band .lede{color:rgba(230,230,191,.78)}
+.quote-facts{display:flex;flex-direction:column;gap:14px;margin-top:32px}
+.quote-facts div{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--cream)}
+.quote-facts svg{flex-shrink:0;margin-top:3px}
+
+/* Forms */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid .full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--cream)}
+.field input,.field select,.field textarea{
+  background:rgba(255,254,248,.06);border:1px solid rgba(230,230,191,.2);
+  color:var(--white);padding:13px 14px;font-size:15px;outline:none;transition:.25s;width:100%;
+}
+.field input:focus,.field select,.field textarea:focus{border-color:var(--gold);background:rgba(255,254,248,.1)}
+.field select option{color:var(--olive)}
+.field textarea{min-height:110px;resize:vertical}
+.form-light .field label{color:var(--olive)}
+.form-light .field input,.form-light .field select,.form-light .field textarea{
+  background:var(--white);border:1px solid rgba(54,56,21,.16);color:var(--ink);
+}
+.form-note{font-size:12px;opacity:.7;margin-top:10px}
+.form-success{
+  display:none;padding:28px;background:rgba(133,144,55,.18);border:1px solid var(--muted);color:var(--cream);
+}
+.form-success.show{display:block}
+
+/* Page heroes */
+.page-hero{
+  position:relative;min-height:42vh;display:flex;align-items:flex-end;
+  padding:80px 0 56px;color:var(--white);overflow:hidden;
+}
+.page-hero .ph-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.page-hero .ph-bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(36,38,14,.25) 0%,rgba(36,38,14,.78) 100%);
+}
+.page-hero .container{position:relative;z-index:2}
+.page-hero h1{color:var(--white);max-width:800px}
+.page-hero p{color:rgba(230,230,191,.85);max-width:520px;margin-top:12px}
+
+/* Services page */
+.svc-showcase{display:flex;flex-direction:column;gap:0}
+.svc-row{
+  display:grid;grid-template-columns:1fr 1fr;min-height:420px;cursor:pointer;
+}
+.svc-row:nth-child(even) .svc-row-copy{order:2}
+.svc-row-img{overflow:hidden}
+.svc-row-img img{width:100%;height:100%;object-fit:cover;min-height:420px;transition:transform .8s var(--ease)}
+.svc-row:hover .svc-row-img img{transform:scale(1.05)}
+.svc-row-copy{padding:64px 56px;display:flex;flex-direction:column;justify-content:center;background:var(--white)}
+.svc-row:nth-child(odd) .svc-row-copy{background:var(--cream-soft)}
+.svc-row-copy h2{font-size:40px;margin:8px 0 14px}
+.svc-row-copy p{color:var(--ink-soft);margin-bottom:22px;max-width:440px}
+
+/* Service detail */
+.sd-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:72px}
+.include-list{list-style:none;margin:24px 0}
+.include-list li{padding:10px 0 10px 28px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+.include-list li::before{content:"";position:absolute;left:0;top:18px;width:12px;height:2px;background:var(--gold)}
+.sd-side{position:sticky;top:110px;align-self:start}
+.sd-panel{background:var(--olive);color:var(--cream);padding:36px 32px}
+.sd-panel h3{color:var(--cream);margin-bottom:10px}
+.sd-panel p{color:rgba(230,230,191,.75);font-size:15px;margin-bottom:22px}
+
+/* Projects page */
+.proj-page-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 22px}
+.proj-item{cursor:pointer}
+.proj-item .img-wrap{position:relative;overflow:hidden;height:420px;margin-bottom:16px}
+.proj-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.proj-item:hover img{transform:scale(1.04)}
+.proj-item .tag{
+  position:absolute;top:16px;left:16px;background:var(--gold);color:var(--olive);
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:6px 10px;
+}
+.proj-item h3{font-size:28px;margin-bottom:4px}
+.proj-item .meta{font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+/* Project detail */
+.pd-hero-img{width:100%;height:62vh;object-fit:cover}
+.pd-meta-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:36px 0;border-bottom:1px solid var(--line);margin-bottom:48px}
+.pd-meta-row strong{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;font-family:'Outfit',sans-serif;font-weight:600}
+.pd-gallery{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin:40px 0}
+.pd-gallery img{width:100%;height:100%;object-fit:cover}
+.pd-gallery .g1{grid-row:span 2;height:520px}
+.pd-gallery .g2,.pd-gallery .g3{height:254px}
+
+/* About */
+.about-intro{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-intro img{width:100%;height:580px;object-fit:cover}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:20px}
+.value{padding:28px 22px;background:var(--white);border-bottom:3px solid var(--gold)}
+.value h3{font-size:22px;margin-bottom:8px}
+.value p{font-size:14px;color:var(--ink-soft)}
+.team-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px}
+.team-card img{width:100%;height:360px;object-fit:cover;margin-bottom:14px}
+.team-card.lead img{height:480px}
+.team-card h3{font-size:24px}
+.team-card span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* Areas page */
+.region-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.region{
+  background:var(--white);border:1px solid var(--line);padding:28px 26px;
+  transition:.3s;
+}
+.region:hover{border-color:var(--gold);transform:translateY(-3px)}
+.region h3{font-size:24px;margin-bottom:12px}
+.region ul{list-style:none}
+.region li{font-size:15px;padding:5px 0;color:var(--ink-soft)}
+.areas-why{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+
+/* Contact */
+.contact-hero{min-height:34vh}
+.contact-wrap{
+  background:var(--cream-soft);padding:64px 0 100px;
+}
+.contact-card{
+  background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:0;
+  box-shadow:0 20px 60px rgba(54,56,21,.08);
+}
+.contact-info{padding:48px 44px;background:var(--olive);color:var(--cream)}
+.contact-info h2{color:var(--cream);font-size:36px;margin-bottom:10px}
+.contact-info > p{color:rgba(230,230,191,.75);margin-bottom:28px}
+.cinfo{display:flex;flex-direction:column;gap:16px;margin-bottom:24px}
+.cinfo a,.cinfo div{display:flex;gap:12px;align-items:flex-start;color:var(--cream);font-size:15px}
+.cinfo svg{flex-shrink:0;margin-top:3px;color:var(--gold)}
+.hours{border-top:1px solid rgba(230,230,191,.15);padding-top:18px;margin-top:8px}
+.hours h4{font-family:'Outfit',sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.hours p{font-size:14px;color:rgba(230,230,191,.85);display:flex;justify-content:space-between;padding:3px 0}
+.map-box{height:200px;margin-top:24px;border:1px solid rgba(230,230,191,.15);overflow:hidden}
+.map-box iframe{width:100%;height:100%;border:0;filter:grayscale(.35) sepia(.15) contrast(1.05)}
+.contact-form-col{padding:48px 44px}
+
+/* Blog */
+.blog-feat{
+  display:grid;grid-template-columns:1.3fr .7fr;gap:0;background:var(--olive);color:var(--cream);cursor:pointer;
+}
+.blog-feat img{width:100%;height:520px;object-fit:cover}
+.blog-feat-copy{padding:56px 48px;display:flex;flex-direction:column;justify-content:center}
+.blog-feat-copy h2{color:var(--cream);font-size:40px;margin:10px 0 14px}
+.blog-feat-copy p{color:rgba(230,230,191,.75);margin-bottom:22px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.blog-card{cursor:pointer}
+.blog-card img{width:100%;height:240px;object-fit:cover;margin-bottom:16px;transition:transform .6s}
+.blog-card:hover img{transform:scale(1.03)}
+.blog-card .cat{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.blog-card h3{font-size:24px;margin:6px 0 8px}
+.blog-card p{font-size:15px;color:var(--ink-soft)}
+.article-wrap{max-width:760px;margin:0 auto;padding:72px 0 40px}
+.article-wrap h1{margin:10px 0 18px}
+.article-wrap .a-meta{font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:32px}
+.article-wrap .a-hero{width:100%;height:460px;object-fit:cover;margin-bottom:40px}
+.article-wrap p{margin-bottom:20px;font-size:18px;line-height:1.8}
+.article-wrap h2{font-size:32px;margin:36px 0 14px}
+.article-wrap ul{margin:0 0 20px 22px}
+.article-wrap li{margin-bottom:8px}
+
+/* Footer */
+.site-footer{background:var(--olive-deep);color:rgba(230,230,191,.78);padding:72px 0 0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:40px;padding-bottom:52px;border-bottom:1px solid rgba(230,230,191,.1)}
+.foot-brand img{height:70px;margin-bottom:16px}
+.foot-brand p{font-size:14px;max-width:280px;line-height:1.7}
+.foot-col h4{
+  font-family:'Outfit',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:16px;font-weight:600;
+}
+.foot-col a,.foot-col p{display:block;font-size:14px;padding:4px 0;color:rgba(230,230,191,.75)}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  padding:22px 0;font-size:12px;color:rgba(230,230,191,.5);
+}
+.foot-legal{display:flex;gap:18px}
+.socials{display:flex;gap:10px;margin-top:18px}
+.socials a{
+  width:36px;height:36px;border:1px solid rgba(230,230,191,.2);
+  display:flex;align-items:center;justify-content:center;color:var(--cream);
+}
+.socials a:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* Utility */
+.mt-20{margin-top:20px}.mt-32{margin-top:32px}
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;cursor:pointer}
+.back-link:hover{color:var(--gold)}
+
+/* Responsive */
+@media (max-width:1100px){
+  .nav-desktop{display:none}
+  .header-phone{display:none}
+  .menu-toggle{display:block}
+  .header-cta{padding:12px 14px;font-size:11px}
+  .live-split,.ba-wrap,.areas-layout,.faq-layout,.quote-grid,.about-intro,.areas-why,.sd-layout{grid-template-columns:1fr;gap:40px}
+  .live-frame{display:none}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:220px}
+  .svc-wide,.svc-mid{grid-column:span 1;grid-row:span 2}
+  .svc-sm{grid-column:span 1}
+  .proj-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .proj-card{height:280px}
+  .proj-card.featured{grid-row:span 1;height:420px}
+  .process-arrow{display:none}
+  .trust-grid{grid-template-columns:repeat(3,1fr)}
+  .trust-item:nth-child(4),.trust-item:nth-child(5){border-top:1px solid rgba(54,56,21,.1)}
+  .values,.process-grid,.t-grid,.region-grid,.blog-grid{grid-template-columns:1fr 1fr}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .svc-row{grid-template-columns:1fr}
+  .svc-row:nth-child(even) .svc-row-copy{order:0}
+  .svc-row-img img{min-height:280px;height:280px}
+  .contact-card{grid-template-columns:1fr}
+  .blog-feat{grid-template-columns:1fr}
+  .blog-feat img{height:320px}
+  .pd-meta-row{grid-template-columns:1fr 1fr}
+  .pd-gallery{grid-template-columns:1fr}
+  .pd-gallery .g1,.pd-gallery .g2,.pd-gallery .g3{height:280px;grid-row:auto}
+  .sd-side{position:static}
+}
+@media (max-width:720px){
+  :root{--header-h:72px}
+  .container,.container-wide,.hero-content{width:calc(100% - 36px)}
+  .brand-logo img{height:50px}
+  .hero-logo{height:68px}
+  .home-hero{height:auto;min-height:80vh}
+  .home-hero h1{font-size:36px}
+  .section{padding:72px 0}
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .bento,.proj-grid,.process-grid,.t-grid,.values,.region-grid,.blog-grid,.proj-page-grid,.form-grid{grid-template-columns:1fr}
+  .svc-wide,.svc-mid,.svc-sm{grid-column:span 1;grid-row:span 1}
+  .bento{grid-auto-rows:200px}
+  .live-visual img,.areas-visual img,.about-intro img{height:360px}
+  .ba-slider{height:360px}
+  .ba-stats{grid-template-columns:1fr}
+  .suburb-cols{grid-template-columns:1fr}
+  .areas-badge{left:16px;bottom:16px}
+  .svc-row-copy{padding:36px 24px}
+  .contact-info,.contact-form-col{padding:32px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .header-cta{display:none}
+  .page-hero{min-height:36vh;padding:60px 0 40px}
+  .proj-item .img-wrap{height:260px}
+  .pd-hero-img{height:40vh}
+  .article-wrap .a-hero{height:240px}
+  .photo-cta{min-height:400px}
+  .quote-band{padding:64px 0}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#home" class="brand-logo" data-nav="home"><img src="https://i.postimg.cc/9fZbhDBD/jake-logo-02.png" alt="Dawson Landscaping &amp; Maintenance"></a>
+    <nav class="nav-desktop">
+      <a href="#home" data-nav="home" class="active">Home</a>
+      <a href="#services" data-nav="services">Services</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#areas" data-nav="areas">Areas</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+      <a href="#blog" data-nav="blog">Blog</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:0893864200">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3c0 1-1 2-2 2C9 19.5 4.5 15 4.5 5.5c0-1 1-2 2-2z"/></svg>
+        08 9386 4200
+      </a>
+      <a href="#contact" class="btn btn-gold header-cta" data-nav="contact">Get a Free Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#home" data-nav="home">Home</a>
+  <a href="#services" data-nav="services">Services</a>
+  <a href="#projects" data-nav="projects">Projects</a>
+  <a href="#about" data-nav="about">About</a>
+  <a href="#areas" data-nav="areas">Areas</a>
+  <a href="#contact" data-nav="contact">Contact</a>
+  <a href="#blog" data-nav="blog">Blog</a>
+  <div class="m-meta">
+    <a class="m-phone" href="tel:0893864200">08 9386 4200</a>
+    <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+  </div>
+</nav>
+
+<!-- ================= HOME ================= -->
+<main id="page-home" class="page active">
+  <section class="home-hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+    <img
+  class="hero-logo"
+  src="https://i.postimg.cc/x8Sg1hYY/jake-logo-01-1-removebg-preview.png"
+  alt="Dawson Landscaping & Maintenance"
+  style="
+    position:absolute !important;
+    top:20px !important;
+    left:50% !important;
+    transform:translateX(-50%) !important;
+    width:112px !important;
+    height:auto !important;
+    margin:12px !important;
+    padding:0 !important;
+    display:block !important;
+    /*background:#eef0c9 !important;*/
+    z-index:30 !important;
+    object-fit:contain !important;
+  "
+>
+      <!-- <img class="hero-logo" src="https://i.postimg.cc/x8Sg1hYY/jake-logo-01-1-removebg-preview.png" alt="Dawson Landscaping &amp; Maintenance" style="
+          position:absolute;
+          top:0;
+          center:0;
+          width:112px;
+          height:auto;
+          margin:0;
+          padding:0;
+          display:block;
+          /*background:#eef0c9;*/
+          z-index:10;
+          object-fit:contain;
+        "> --><br>
+      <div class="eyebrow gold">Perth Landscaping &amp; Maintenance</div>
+      <h1>Transform Your Outdoor Space with Expert Perth Landscaping</h1>
+      <p class="lede">From first sketch to final plant, we design and build outdoor spaces that belong to the Western Australian light, climate and way of life.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+        <a href="tel:0893864200" class="btn btn-ghost">Call Now</a>
+      </div>
+    <!--   <a class="hero-phone" href="tel:0893864200">Talk to the team today — <span>08 9386 4200</span></a> -->
+    </div>
+    <div class="scroll-hint">Explore<i></i></div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="container-wide trust-grid">
+      <div class="trust-item"><strong>15+</strong><span>Years in Perth</span></div>
+      <div class="trust-item"><strong>500+</strong><span>Gardens Transformed</span></div>
+      <div class="trust-item"><strong>40+</strong><span>Suburbs Serviced</span></div>
+      <div class="trust-item"><strong>Fully</strong><span>Licensed &amp; Insured</span></div>
+      <div class="trust-item"><strong>Family</strong><span>Owned &amp; Operated</span></div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container live-split">
+      <div class="live-visual reveal">
+        <div class="live-frame"></div>
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=80" alt="Contemporary Perth outdoor living terrace">
+        <div class="live-caption">Cottesloe · Outdoor Living</div>
+      </div>
+      <div class="live-copy reveal">
+        <div class="eyebrow">The Dawson Approach</div>
+        <h2>Designed for the Way You Live</h2>
+        <p class="lede">Perth homes deserve gardens that work as hard as they look. We shape outdoor rooms for long summer evenings, native planting that thrives in our soil, and construction built for a coastal climate.</p>
+        <div class="live-points">
+          <div class="live-point">
+            <div class="live-num">01</div>
+            <div><h4>Climate-true design</h4><p>Planting and materials chosen for WA heat, sand, limestone and salt air — not a catalogue from elsewhere.</p></div>
+          </div>
+          <div class="live-point">
+            <div class="live-num">02</div>
+            <div><h4>Architecture first</h4><p>Lines, levels and proportion that sit quietly with the house. Nothing fussy. Nothing temporary.</p></div>
+          </div>
+          <div class="live-point">
+            <div class="live-num">03</div>
+            <div><h4>Built to be used</h4><p>Shade, seating, lawn for the kids, a path that actually gets walked. Beauty with a job to do.</p></div>
+          </div>
+        </div>
+        <a href="#about" class="btn btn-ghost-dark" data-nav="about">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">What We Do</div>
+        <h2>Landscaping, crafted end to end</h2>
+        <p class="lede">Design, construction and care under one Perth team — so the drawing you approve is the garden you live in.</p>
+      </div>
+      <div class="bento">
+        <article class="svc-tile svc-wide" data-service="landscape-design">
+          <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=1400&q=80" alt="Landscape design plans and garden">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Landscape Design</h3><p>Masterplans that resolve levels, living, planting and the long view.</p></div>
+        </article>
+        <article class="svc-tile svc-mid" data-service="landscaping-construction">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="Landscaping construction">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Landscaping Construction</h3><p>In-house build teams. Clean sites. Honest finishes.</p></div>
+        </article>
+        <article class="svc-tile svc-sm" data-service="garden-design">
+          <img src="https://sunset.com/wp-content/uploads/the-food-forward-garden-raised-beds-border-christian-douglas-design-pc-sasha-gulish.jpg?auto=format&fit=crop&w=800&q=80" alt="Garden design">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Garden Design</h3></div>
+        </article>
+        <article class="svc-tile svc-sm" data-service="paving">
+          <img src="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=800&q=80" alt="Paving and outdoor areas">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Paving &amp; Outdoor Areas</h3></div>
+        </article>
+        <article class="svc-tile svc-sm" data-service="retaining-walls">
+          <img src="https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=800&q=80" alt="Retaining walls">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Retaining Walls</h3></div>
+        </article>
+        <article class="svc-tile svc-sm" data-service="lawn-planting">
+          <img src="https://grassfactory.co.za/wp-content/uploads/2015/02/Grass-Fcatory-Planting-Grass-101-101.jpg?auto=format&fit=crop&w=800&q=80" alt="Lawn and planting">
+          <div class="go">→</div>
+          <div class="svc-info"><h3>Lawn &amp; Planting</h3></div>
+        </article>
+      </div>
+      <div style="margin-top:28px;display:flex;gap:18px;flex-wrap:wrap">
+        <a href="#services" class="btn btn-olive" data-nav="services">View All Services</a>
+        <span class="btn-line" data-service="irrigation" style="align-self:center;cursor:pointer">Irrigation &amp; Maintenance →</span>
+        <span class="btn-line" data-service="commercial" style="align-self:center;cursor:pointer">Commercial Landscaping →</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container ba-wrap">
+      <div class="reveal">
+        <div class="ba-slider" id="baSlider">
+          <img class="ba-after" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="After — completed landscape">
+          <div class="ba-before-clip" id="baClip">
+            <img src="https://images.unsplash.com/photo-1560749282-b029d25c59c6?auto=format&fit=crop&w=1400&q=80" alt="Before — tired garden">
+          </div>
+          <div class="ba-handle" id="baHandle"></div>
+          <span class="ba-tag before">Before</span>
+          <span class="ba-tag after">After</span>
+        </div>
+      </div>
+      <div class="ba-copy reveal">
+        <div class="eyebrow">Transformations</div>
+        <h2>A tired block. A finished garden. Same address.</h2>
+        <p class="lede">Most of our work begins with a garden that no longer fits the house — or never did. We regrade, rebuild and replant until the outdoor space feels inevitable.</p>
+        <div class="ba-stats">
+          <div class="ba-stat"><strong>8 weeks</strong><span>Typical residential build</span></div>
+          <div class="ba-stat"><strong>Nedlands</strong><span>Featured project suburb</span></div>
+          <div class="ba-stat"><strong>Full redesign</strong><span>Levels, paving, planting, lighting</span></div>
+          <div class="ba-stat"><strong>One team</strong><span>Design through to handover</span></div>
+        </div>
+        <a href="#projects" class="btn btn-gold" data-nav="projects">See More Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section olive">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow gold">Selected Work</div>
+        <h2>Featured Perth projects</h2>
+        <p class="lede" style="color:rgba(230,230,191,.75)">Private gardens and outdoor rooms across the western suburbs, river and coast.</p>
+      </div>
+      <div class="proj-grid">
+        <article class="proj-card featured" data-project="cottesloe-retreat">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=80" alt="Cottesloe coastal garden retreat">
+          <div class="proj-meta"><div class="loc">Cottesloe · Residential</div><h3>Coastal Garden Retreat</h3></div>
+        </article>
+        <article class="proj-card" data-project="dalkeith-courtyard">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Dalkeith courtyard">
+          <div class="proj-meta"><div class="loc">Dalkeith</div><h3>Limestone Courtyard</h3></div>
+        </article>
+        <article class="proj-card" data-project="claremont-family">
+          <img src="https://i.pinimg.com/736x/14/1c/55/141c55bef6e4344cccafb6ed6eff67b9.jpg?auto=format&fit=crop&w=900&q=80" alt="Claremont family garden">
+          <div class="proj-meta"><div class="loc">Claremont</div><h3>Family Lawn &amp; Terrace</h3></div>
+        </article>
+        <article class="proj-card" data-project="applecross-pool">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80" alt="Applecross pool landscape">
+          <div class="proj-meta"><div class="loc">Applecross</div><h3>Pool Landscape</h3></div>
+        </article>
+        <article class="proj-card" data-project="subiacolane">
+          <img src="https://www.astekyork.co.uk/wp-content/uploads/2026/05/029-C0491-AL-scaled.jpg?auto=format&fit=crop&w=900&q=80" alt="Subiaco town garden">
+          <div class="proj-meta"><div class="loc">Subiaco</div><h3>Town Garden</h3></div>
+        </article>
+      </div>
+      <div style="margin-top:28px"><a href="#projects" class="btn btn-ghost" data-nav="projects">All Projects</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">How We Work</div>
+        <h2>Tell Us → Design → Build</h2>
+        <p class="lede" style="margin:0 auto">Three clear stages. One conversation from the first site visit to the last plant going in.</p>
+      </div>
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Site consultation">
+          <div class="process-arrow">→</div>
+          <div class="step">01</div>
+          <h3>Tell Us</h3>
+          <p>A walk around the block, a frank brief and a feel for how you actually live. We listen before we draw.</p>
+        </article>
+        <article class="process-card reveal">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" alt="Landscape design process">
+          <div class="process-arrow">→</div>
+          <div class="step">02</div>
+          <h3>Design</h3>
+          <p>Concept, materials and planting — resolved in drawings you can read, costed before a shovel hits the sand.</p>
+        </article>
+        <article class="process-card reveal">
+          <img src="https://shifton.com/wp-content/uploads/2025/02/joyful-gardener-topiary.webp?auto=format&fit=crop&w=900&q=80" alt="Landscape construction">
+          <div class="step">03</div>
+          <h3>Build</h3>
+          <p>Our own crews. Scheduled, tidy, and on the tools until the garden is ready to be lived in.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Client Voices</div>
+        <h2>What Perth homeowners say</h2>
+      </div>
+      <div class="t-grid">
+        <article class="t-card reveal">
+          <blockquote>“They understood the house immediately. The garden now feels like it was always meant to be there.”</blockquote>
+          <div class="t-who">
+            <img class="t-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="Sarah M">
+            <div><strong>Sarah M.</strong><span>Nedlands · Full redesign</span></div>
+          </div>
+        </article>
+        <article class="t-card reveal">
+          <blockquote>“On time, on quote, and the limestone work is exceptional. We use the backyard every evening now.”</blockquote>
+          <div class="t-who">
+            <img class="t-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="James R">
+            <div><strong>James R.</strong><span>Cottesloe · Paving &amp; walls</span></div>
+          </div>
+        </article>
+        <article class="t-card reveal">
+          <blockquote>“Jake’s team treated the place like their own. Native planting that actually thrives — finally.”</blockquote>
+          <div class="t-who">
+            <img class="t-avatar" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=80" alt="Priya K">
+            <div><strong>Priya K.</strong><span>Floreat · Garden &amp; irrigation</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container areas-layout">
+      <div class="reveal">
+        <div class="eyebrow">Perth &amp; Surrounds</div>
+        <h2>Areas we service</h2>
+        <p class="lede">From the western suburbs to the river, hills and coast — we know the soils, the councils and the way Perth gardens need to be built.</p>
+        <ul class="suburb-cols">
+          <li>Nedlands</li><li>Cottesloe</li>
+          <li>Claremont</li><li>Dalkeith</li>
+          <li>Peppermint Grove</li><li>Mosman Park</li>
+          <li>City Beach</li><li>Floreat</li>
+          <li>Subiaco</li><li>Applecross</li>
+          <li>South Perth</li><li>Mount Lawley</li>
+        </ul>
+        <a href="#areas" class="btn btn-olive" data-nav="areas">All Service Areas</a>
+      </div>
+      <div class="areas-visual reveal">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1200&q=80" alt="Perth residential streetscape">
+        <div class="areas-badge"><strong>40+</strong><span>Perth suburbs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="container faq-layout">
+      <div class="reveal">
+        <div class="eyebrow">Questions</div>
+        <h2>A few things people ask</h2>
+        <p class="lede">Straight answers before you pick up the phone.</p>
+        <a href="#contact" class="btn btn-gold mt-32" data-nav="contact">Ask Us Anything</a>
+      </div>
+      <div>
+        <div class="faq-item open">
+          <button class="faq-q">How much does a landscaping project cost in Perth? <span class="icon">+</span></button>
+          <div class="faq-a">Most private gardens we build sit between $45,000 and $180,000, depending on levels, hardscape and planting. We provide a clear, staged quote after the design is agreed — no vague ranges once the scope is set.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you handle design and construction? <span class="icon">+</span></button>
+          <div class="faq-a">Yes. Dawson is a design-and-build studio. Keeping both in-house means the drawing is buildable, the quote is real, and the crew on site already know the intent.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How long does a typical project take? <span class="icon">+</span></button>
+          <div class="faq-a">Design is usually two to four weeks. Construction for a standard residential garden is six to ten weeks, weather and approvals allowing. Larger or staged works are programmed with you from the outset.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can you work with our architect or builder? <span class="icon">+</span></button>
+          <div class="faq-a">Regularly. We sit comfortably beside architects, builders and interior designers — coordinating levels, materials and access so the landscape finishes with the house, not after it.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you offer maintenance after handover? <span class="icon">+</span></button>
+          <div class="faq-a">We do. Seasonal care, irrigation checks and garden resets are available for clients who want the same team looking after what we built.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="photo-cta">
+    <div class="container reveal">
+      <div class="eyebrow gold">Start the conversation</div>
+      <h2>Your garden, properly considered.</h2>
+      <p>Tell us about the block, the house and how you want to live outside. We’ll come to you.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+        <a href="tel:0893864200" class="btn btn-ghost">08 9386 4200</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band" id="home-quote">
+    <div class="container quote-grid">
+      <div>
+        <div class="eyebrow gold">Free on-site quote</div>
+        <h2>Tell us about your outdoor space</h2>
+        <p class="lede">A short brief is enough. We’ll be in touch within one business day to arrange a visit.</p>
+        <div class="quote-facts">
+          <div>
+            <svg width="18" height="18" fill="none" stroke="#E5B117" stroke-width="1.6"><path d="M3 10l4 4 8-9"/></svg>
+            No call-out fee across metropolitan Perth
+          </div>
+          <div>
+            <svg width="18" height="18" fill="none" stroke="#E5B117" stroke-width="1.6"><path d="M3 10l4 4 8-9"/></svg>
+            Design concepts available after the first meeting
+          </div>
+          <div>
+            <svg width="18" height="18" fill="none" stroke="#E5B117" stroke-width="1.6"><path d="M3 10l4 4 8-9"/></svg>
+            Licensed, insured and WA-owned
+          </div>
+        </div>
+      </div>
+      <form class="quote-form" data-form="home">
+        <div class="form-grid">
+          <div class="field"><label>Name</label><input name="name" required placeholder="Your name"></div>
+          <div class="field"><label>Phone</label><input name="phone" required placeholder="04xx xxx xxx"></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required placeholder="you@email.com"></div>
+          <div class="field"><label>Suburb</label><input name="suburb" required placeholder="e.g. Claremont"></div>
+          <div class="field full"><label>Service</label>
+            <select name="service">
+              <option>Landscape Design</option>
+              <option>Full Design &amp; Construct</option>
+              <option>Paving &amp; Outdoor Areas</option>
+              <option>Retaining Walls</option>
+              <option>Garden &amp; Planting</option>
+              <option>Irrigation &amp; Maintenance</option>
+              <option>Commercial</option>
+            </select>
+          </div>
+          <div class="field full"><label>About the project</label><textarea name="message" placeholder="Tell us a little about the space"></textarea></div>
+          <div class="full"><button class="btn btn-gold" type="submit">Request My Quote</button>
+            <p class="form-note">By sending, you agree we may contact you about this enquiry.</p></div>
+        </div>
+        <div class="form-success">Thank you. We’ve received your enquiry and will be in touch within one business day.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ================= SERVICES ================= -->
+<main id="page-services" class="page">
+  <section class="page-hero">
+    <div class="ph-bg" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBWRM50vWF1lIoxZ0YMKH3eQFWnj3Dom80CRztcprvl7zB5CMRARvt21Y&s?auto=format&fit=crop&w=2200&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">What we do</div>
+      <h1>Services</h1>
+      <p>Design, construction and long-term care — the full life of a Perth garden, held by one team.</p>
+    </div>
+  </section>
+  <div class="svc-showcase">
+    <article class="svc-row" data-service="landscape-design">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Landscape design"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">01</div>
+        <h2>Landscape Design</h2>
+        <p>Site analysis, concept and detailed design that settle the house into the land — levels, living, planting and the view beyond the fence.</p>
+        <span class="btn-line">Explore Landscape Design</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="garden-design">
+      <div class="svc-row-img"><img src="https://sunset.com/wp-content/uploads/the-food-forward-garden-raised-beds-border-christian-douglas-design-pc-sasha-gulish.jpg?auto=format&fit=crop&w=1200&q=80" alt="Garden design"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">02</div>
+        <h2>Garden Design</h2>
+        <p>Planting with purpose. Structure, seasonal colour and native backbone, composed for Perth’s light and a long, dry summer.</p>
+        <span class="btn-line">Explore Garden Design</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="landscaping-construction">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80" alt="Landscaping construction"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">03</div>
+        <h2>Landscaping Construction</h2>
+        <p>We build what we draw. Earthworks, structure, finishes and planting — programmed, supervised and finished by Dawson crews.</p>
+        <span class="btn-line">Explore Construction</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="paving">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=1200&q=80" alt="Paving"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">04</div>
+        <h2>Paving &amp; Outdoor Areas</h2>
+        <p>Terraces, paths, driveways and pool surrounds in limestone, granite, porcelain and exposed aggregate — laid to last in WA conditions.</p>
+        <span class="btn-line">Explore Paving</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="retaining-walls">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=1200&q=80" alt="Retaining walls"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">05</div>
+        <h2>Retaining Walls</h2>
+        <p>Engineered walls in limestone, block and sleeper that create usable ground, clean lines and a garden that finally sits still.</p>
+        <span class="btn-line">Explore Retaining Walls</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="lawn-planting">
+      <div class="svc-row-img"><img src="https://dam.thdstatic.com/content/production/Vrh0gzQ9bRwwz3jwI5h5TQ/vQi28Qumi0FG05XkwC9TKQ/Original%20file/how-to-plant-the-lawn-of-your-dreams-step-2.jpg?auto=format&fit=crop&w=1200&q=80" alt="Lawn and planting"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">06</div>
+        <h2>Lawn &amp; Planting</h2>
+        <p>Couch, kikuyu or native lawn. Garden beds with the right plant in the right place — established properly, not just dropped in.</p>
+        <span class="btn-line">Explore Lawn &amp; Planting</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="irrigation">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80" alt="Irrigation"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">07</div>
+        <h2>Irrigation &amp; Maintenance</h2>
+        <p>Smart watering designed for scheme or bore, and a maintenance programme that keeps the garden as it was handed over.</p>
+        <span class="btn-line">Explore Irrigation</span>
+      </div>
+    </article>
+    <article class="svc-row" data-service="commercial">
+      <div class="svc-row-img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Commercial landscaping"></div>
+      <div class="svc-row-copy">
+        <div class="eyebrow">08</div>
+        <h2>Commercial Landscaping</h2>
+        <p>Display villages, strata, hospitality and workplace landscapes — built to a programme, maintained to a standard.</p>
+        <span class="btn-line">Explore Commercial</span>
+      </div>
+    </article>
+  </div>
+  <section class="photo-cta" style="min-height:380px">
+    <div class="container">
+      <div class="eyebrow gold">Ready when you are</div>
+      <h2>Which service do you need?</h2>
+      <p>If you’re unsure, start with a site visit. We’ll tell you plainly what the block needs.</p>
+      <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= SERVICE DETAIL ================= -->
+<main id="page-service-detail" class="page">
+  <section class="page-hero" id="sdHero">
+    <div class="ph-bg" id="sdHeroBg"></div>
+    <div class="container">
+      <div class="back-link" data-nav="services" style="color:var(--gold)">← All Services</div>
+      <div class="eyebrow gold" id="sdEyebrow">Service</div>
+      <h1 id="sdTitle">Service</h1>
+      <p id="sdLede"></p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container sd-layout">
+      <div>
+        <p id="sdBody" class="lede" style="max-width:none;font-size:18px;margin-bottom:28px"></p>
+        <h3>What’s included</h3>
+        <ul class="include-list" id="sdInclude"></ul>
+        <h3 class="mt-32">How we approach it</h3>
+        <p id="sdApproach" style="color:var(--ink-soft);margin-top:12px"></p>
+        <div style="margin-top:36px;display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+          <a href="#projects" class="btn btn-ghost-dark" data-nav="projects">Related Projects</a>
+        </div>
+      </div>
+      <aside class="sd-side">
+        <div class="sd-panel">
+          <h3>Talk to Dawson</h3>
+          <p>A fifteen-minute call is often enough to know whether we’re the right fit.</p>
+          <a href="tel:0893864200" class="btn btn-gold" style="width:100%;margin-bottom:10px">08 9386 4200</a>
+          <a href="#contact" class="btn btn-ghost" data-nav="contact" style="width:100%">Send an Enquiry</a>
+        </div>
+        <img id="sdSideImg" alt="" style="width:100%;height:260px;object-fit:cover;margin-top:14px">
+      </aside>
+    </div>
+  </section>
+</main>
+
+<!-- ================= PROJECTS ================= -->
+<main id="page-projects" class="page">
+  <section class="page-hero">
+    <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2200&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">Selected work</div>
+      <h1>Projects</h1>
+      <p>Private gardens and outdoor rooms across Perth — each one specific to its suburb, soil and house.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="filters" id="projFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="gardens">Gardens</button>
+        <button class="filter-btn" data-filter="paving">Paving</button>
+        <button class="filter-btn" data-filter="pools">Pools &amp; Outdoor</button>
+        <button class="filter-btn" data-filter="retaining">Retaining</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+      </div>
+      <div class="proj-page-grid" id="projGrid"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= PROJECT DETAIL ================= -->
+<main id="page-project-detail" class="page">
+  <img class="pd-hero-img" id="pdHero" alt="">
+  <section class="section" style="padding-top:48px">
+    <div class="container">
+      <div class="back-link" data-nav="projects">← All Projects</div>
+      <div class="eyebrow" id="pdLoc"></div>
+      <h1 id="pdTitle"></h1>
+      <div class="pd-meta-row" id="pdMeta"></div>
+      <div style="display:grid;grid-template-columns:1.2fr .8fr;gap:48px" class="pd-copy-grid">
+        <p id="pdBody" class="lede" style="max-width:none"></p>
+        <p id="pdResult" style="color:var(--ink-soft)"></p>
+      </div>
+      <div class="pd-gallery" id="pdGallery"></div>
+      <a href="#contact" class="btn btn-gold" data-nav="contact">Start a Similar Project</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= ABOUT ================= -->
+<main id="page-about" class="page">
+  <section class="page-hero">
+    <div class="ph-bg" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoJKMW1A-gaU-y74ABy-eEHOGye5hkE0RvviJXxLaN7SQXGayjJYiwfJ1C&s=10?auto=format&fit=crop&w=1500&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">The studio</div>
+      <h1>About Dawson</h1>
+      <p>A Perth landscaping company built on craft, climate sense and the belief that a garden should feel inevitable.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container about-intro">
+      <img src="https://www.businessnews.com.au/sites/default/files/2024-12/Charlie%20Dawson%20Ian%20Dawson-5%20%281%29.jpg?auto=format&fit=crop&w=1200&q=80" alt="Dawson team at work" class="reveal">
+      <div class="reveal">
+        <div class="eyebrow">Our story</div>
+        <h2>Built in Perth, for Perth gardens.</h2>
+        <p class="lede">Dawson Landscaping &amp; Maintenance began with Jake Dawson on the tools — learning how Western Australian ground actually behaves. Sand. Limestone. Salt. A summer that does not forgive a lazy plant choice.</p>
+        <p style="color:var(--ink-soft);margin-top:16px">Fifteen years on, we remain a hands-on studio. Designers who visit site. Builders who read a drawing. A maintenance crew that knows which gardens we planted, and why.</p>
+        <p style="color:var(--ink-soft);margin-top:16px">We work mostly on private homes across the western suburbs, the river and the coast — with a smaller book of commercial work for clients who want the same standard.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">How we decide</div>
+        <h2>Values we build by</h2>
+      </div>
+      <div class="values">
+        <article class="value"><h3>Craft</h3><p>Joints that line up. Levels that drain. Planting that is finished, not filled.</p></article>
+        <article class="value"><h3>Honesty</h3><p>A quote that matches the drawing. A timeline we mean. A call when something changes.</p></article>
+        <article class="value"><h3>Climate</h3><p>Every choice tested against Perth heat, water and soil — not a trend from elsewhere.</p></article>
+        <article class="value"><h3>Longevity</h3><p>We still visit gardens we built a decade ago. They should look better, not tired.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">People</div>
+        <h2>The team on your job</h2>
+      </div>
+      <div class="team-grid">
+        <article class="team-card lead">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80" alt="Jake Dawson">
+          <span>Founder &amp; Director</span>
+          <h3>Jake Dawson</h3>
+          <p style="font-size:15px;color:var(--ink-soft);margin-top:6px">Design lead. Still on site for every major set-out.</p>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Hannah Cole">
+          <span>Senior Designer</span>
+          <h3>Hannah Cole</h3>
+        </article>
+        <article class="team-card">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=80" alt="Tom Reeves">
+          <span>Construction Lead</span>
+          <h3>Tom Reeves</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section olive">
+    <div class="container" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center" id="aboutTrust">
+      <div><strong style="font-family:'Fraunces',serif;font-size:36px;color:var(--gold);display:block">Licensed</strong><span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase">WA Building / Landscaping</span></div>
+      <div><strong style="font-family:'Fraunces',serif;font-size:36px;color:var(--gold);display:block">Insured</strong><span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase">Public &amp; Works Cover</span></div>
+      <div><strong style="font-family:'Fraunces',serif;font-size:36px;color:var(--gold);display:block">LIA</strong><span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase">Industry Member</span></div>
+      <div><strong style="font-family:'Fraunces',serif;font-size:36px;color:var(--gold);display:block">ABN</strong><span style="font-size:13px;letter-spacing:.08em;text-transform:uppercase">45 128 394 761</span></div>
+    </div>
+  </section>
+  <section class="photo-cta" style="min-height:380px">
+    <div class="container">
+      <h2>Come and see the work.</h2>
+      <p>We’re happiest walking a site, not sitting in a showroom.</p>
+      <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= AREAS ================= -->
+<main id="page-areas" class="page">
+  <section class="page-hero">
+    <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=2200&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">Perth metropolitan</div>
+      <h1>Areas We Service</h1>
+      <p>Local knowledge is not a slogan here. Soil, salt, council and microclimate change suburb to suburb.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container areas-why">
+      <div>
+        <div class="eyebrow">Why it matters</div>
+        <h2>A Floreat block is not a Roleystone block.</h2>
+        <p class="lede">Spearwood sands, limestone ridges, heavy hills loam, salt-laden wind off the Indian Ocean. We design and build for the ground underfoot — and we already know the local approvals.</p>
+      </div>
+      <img src="https://timdavieslandscaping.com.au/wp-content/uploads/2021/02/LVJ_030.jpg?auto=format&fit=crop&w=1200&q=80" alt="Perth home and garden" style="width:100%;height:420px;object-fit:cover">
+    </div>
+  </section>
+  <section class="section cream">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Coverage</div>
+        <h2>Where you’ll find our work</h2>
+      </div>
+      <div class="region-grid">
+        <article class="region">
+          <h3>Western Suburbs</h3>
+          <ul>
+            <li>Nedlands</li><li>Dalkeith</li><li>Claremont</li><li>Cottesloe</li>
+            <li>Peppermint Grove</li><li>Mosman Park</li><li>Swanbourne</li><li>Subiaco</li>
+          </ul>
+        </article>
+        <article class="region">
+          <h3>Coastal</h3>
+          <ul>
+            <li>City Beach</li><li>Floreat</li><li>Scarborough</li><li>Trigg</li>
+            <li>North Beach</li><li>Cottesloe Beachside</li><li>Watermans Bay</li>
+          </ul>
+        </article>
+        <article class="region">
+          <h3>River &amp; South</h3>
+          <ul>
+            <li>Applecross</li><li>Attadale</li><li>Melville</li><li>South Perth</li>
+            <li>Como</li><li>Kensington</li><li>Salter Point</li>
+          </ul>
+        </article>
+        <article class="region">
+          <h3>Inner North</h3>
+          <ul>
+            <li>Mount Lawley</li><li>Highgate</li><li>Mount Hawthorn</li><li>Leederville</li>
+            <li>Wembley</li><li>West Leederville</li><li>North Perth</li>
+          </ul>
+        </article>
+        <article class="region">
+          <h3>Hills &amp; East</h3>
+          <ul>
+            <li>Darlington</li><li>Glen Forrest</li><li>Gooseberry Hill</li><li>Kalamunda</li>
+            <li>Lesmurdie</li><li>Roleystone</li>
+          </ul>
+        </article>
+        <article class="region">
+          <h3>Further afield</h3>
+          <ul>
+            <li>Fremantle</li><li>East Fremantle</li><li>Bicton</li><li>Joondalup (select)</li>
+            <li>Mandurah (select)</li><li>By arrangement</li>
+          </ul>
+        </article>
+      </div>
+      <p style="margin-top:28px;color:var(--ink-soft);font-size:15px">Don’t see your suburb? Call us. We regularly travel for the right project.</p>
+    </div>
+  </section>
+  <section class="photo-cta" style="min-height:380px">
+    <div class="container">
+      <h2>Working in your suburb this month.</h2>
+      <p>Ask where we’re on site — you’re welcome to see a garden in progress.</p>
+      <a href="#contact" class="btn btn-gold" data-nav="contact">Get a Free Quote</a>
+    </div>
+  </section>
+</main>
+
+<!-- ================= CONTACT ================= -->
+<main id="page-contact" class="page">
+  <section class="page-hero contact-hero">
+    <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=2200&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">Visit · Call · Write</div>
+      <h1>Contact</h1>
+      <p>One conversation to start. We’ll take it from there.</p>
+    </div>
+  </section>
+  <div class="contact-wrap">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-info">
+          <h2>Get in touch</h2>
+          <p>Office hours are for the phone. Site visits are booked seven days where it helps.</p>
+          <div class="cinfo">
+            <a href="tel:0893864200">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5.5 3.5h3l1.5 4-2 1.5a12 12 0 006 6l1.5-2 4 1.5v3c0 1-1 2-2 2C8 19.5 3.5 15 3.5 5.5c0-1 1-2 2-2z"/></svg>
+              08 9386 4200
+            </a>
+            <a href="tel:0412856330">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="16" rx="2"/><path d="M10 16h4"/></svg>
+              0412 856 330
+            </a>
+            <a href="mailto:hello@dawsonlandscaping.com.au">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="14" height="10" rx="1"/><path d="M2 6l7 5 7-5"/></svg>
+              hello@dawsonlandscaping.com.au
+            </a>
+            <div>
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 16s6-5.2 6-9A6 6 0 103 7c0 3.8 6 9 6 9z"/><circle cx="9" cy="7" r="2"/></svg>
+              18 Stirling Highway, Nedlands WA 6009
+            </div>
+          </div>
+          <div class="hours">
+            <h4>Opening hours</h4>
+            <p><span>Monday – Friday</span><span>7:00am – 5:00pm</span></p>
+            <p><span>Saturday</span><span>8:00am – 1:00pm</span></p>
+            <p><span>Sunday</span><span>By appointment</span></p>
+          </div>
+          <div class="map-box">
+            <iframe title="Dawson Landscaping Nedlands" src="https://maps.google.com/maps?q=Nedlands%20WA%206009&z=13&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="contact-form-col">
+          <div class="eyebrow">Free quote</div>
+          <h3 style="margin-bottom:8px">Request a site visit</h3>
+          <p style="color:var(--ink-soft);font-size:15px;margin-bottom:22px">Share a few details. We’ll reply within one business day.</p>
+          <form class="quote-form form-light" data-form="contact">
+            <div class="form-grid">
+              <div class="field"><label>Name</label><input name="name" required></div>
+              <div class="field"><label>Phone</label><input name="phone" required></div>
+              <div class="field"><label>Email</label><input type="email" name="email" required></div>
+              <div class="field"><label>Suburb</label><input name="suburb" required></div>
+              <div class="field full"><label>Service of interest</label>
+                <select name="service">
+                  <option>Landscape Design</option>
+                  <option>Full Design &amp; Construct</option>
+                  <option>Paving &amp; Outdoor Areas</option>
+                  <option>Retaining Walls</option>
+                  <option>Garden &amp; Planting</option>
+                  <option>Irrigation &amp; Maintenance</option>
+                  <option>Commercial</option>
+                </select>
+              </div>
+              <div class="field full"><label>Message</label><textarea name="message" placeholder="Block size, timing, what you’d like to change"></textarea></div>
+              <div class="full"><button class="btn btn-gold" type="submit">Send Enquiry</button></div>
+            </div>
+            <div class="form-success" style="color:var(--olive);margin-top:16px">Thank you. We’ve received your enquiry and will be in touch within one business day.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ================= BLOG ================= -->
+<main id="page-blog" class="page">
+  <section class="page-hero">
+    <div class="ph-bg" style="background-image:url('https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=2200&q=80')"></div>
+    <div class="container">
+      <div class="eyebrow gold">Notes from the studio</div>
+      <h1>Insights</h1>
+      <p>Practical thinking on Perth gardens, materials and the way we build.</p>
+    </div>
+  </section>
+  <article class="blog-feat" data-article="natives">
+    <img src="https://www.housedigest.com/img/gallery/15-drought-resistant-plants-that-will-thrive-without-much-water/l-intro-1629380383.jpg?auto=format&fit=crop&w=1400&q=80" alt="Perth native planting">
+    <div class="blog-feat-copy">
+      <div class="eyebrow gold">Planting · Featured</div>
+      <h2>Native plants that thrive on almost no water</h2>
+      <p>A short list we actually specify — not a botanical catalogue — for western-suburb and coastal gardens that need to look considered in March.</p>
+      <span class="btn-line" style="color:var(--gold);border-color:var(--gold)">Read the article</span>
+    </div>
+  </article>
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid" id="blogGrid"></div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= ARTICLE ================= -->
+<main id="page-article" class="page">
+  <div class="container">
+    <article class="article-wrap">
+      <div class="back-link" data-nav="blog">← All Insights</div>
+      <div class="eyebrow" id="artCat"></div>
+      <h1 id="artTitle"></h1>
+      <div class="a-meta" id="artMeta"></div>
+      <img class="a-hero" id="artHero" alt="">
+      <div id="artBody"></div>
+      <div style="margin-top:48px;padding-top:32px;border-top:1px solid var(--line)">
+        <a href="#contact" class="btn btn-gold" data-nav="contact">Talk to us about your garden</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<!-- ================= LEGAL ================= -->
+<main id="page-privacy" class="page">
+  <section class="section">
+    <div class="container" style="max-width:760px">
+      <div class="eyebrow">Legal</div>
+      <h1>Privacy Policy</h1>
+      <p style="margin:24px 0;color:var(--ink-soft)">Dawson Landscaping &amp; Maintenance collects only the details you give us through this site or over the phone — name, contact information and project notes — so we can respond to your enquiry and deliver our services. We do not sell personal information. Enquiries are stored securely and retained only as long as needed for the job or as required by Australian law. To update or remove your details, write to hello@dawsonlandscaping.com.au.</p>
+    </div>
+  </section>
+</main>
+<main id="page-terms" class="page">
+  <section class="section">
+    <div class="container" style="max-width:760px">
+      <div class="eyebrow">Legal</div>
+      <h1>Terms of Use</h1>
+      <p style="margin:24px 0;color:var(--ink-soft)">This website is provided by Dawson Landscaping &amp; Maintenance for general information. Quotes, timelines and project outcomes are confirmed in writing for each job. Images show completed Dawson work or representative landscapes. All content remains the property of Dawson unless noted. Use of this site constitutes acceptance of these terms under the laws of Western Australia.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="https://i.postimg.cc/x8Sg1hYY/jake-logo-01-1-removebg-preview.png" alt="Dawson Landscaping &amp; Maintenance">
+        <p>Design-and-build landscaping for Perth homes and considered commercial spaces. Climate-true, carefully made.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Houzz">HZ</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services" data-nav="services">Landscape Design</a>
+        <a href="#services" data-nav="services">Construction</a>
+        <a href="#services" data-nav="services">Paving &amp; Outdoor</a>
+        <a href="#services" data-nav="services">Retaining Walls</a>
+        <a href="#services" data-nav="services">Irrigation &amp; Care</a>
+        <a href="#services" data-nav="services">Commercial</a>
+      </div>
+      <div class="foot-col">
+        <h4>Quick links</h4>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#about" data-nav="about">About Us</a>
+        <a href="#areas" data-nav="areas">Areas We Service</a>
+        <a href="#blog" data-nav="blog">Insights</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <a href="#contact" data-nav="contact">Free Quote</a>
+      </div>
+      <div class="foot-col">
+        <h4>Visit &amp; hours</h4>
+        <p>18 Stirling Highway<br>Nedlands WA 6009</p>
+        <p>Mon–Fri 7:00am–5:00pm<br>Sat 8:00am–1:00pm</p>
+        <a href="tel:0893864200">08 9386 4200</a>
+        <a href="mailto:hello@dawsonlandscaping.com.au">hello@dawsonlandscaping.com.au</a>
+        <a href="#contact" class="btn btn-gold" data-nav="contact" style="margin-top:16px">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Dawson Landscaping &amp; Maintenance. Perth, Western Australia. All rights reserved. Developed by Zannatul.</span>
+      <div class="foot-legal">
+        <a href="#privacy" data-nav="privacy">Privacy</a>
+        <a href="#terms" data-nav="terms">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const services = {
+  'landscape-design': {
+    title:'Landscape Design',
+    eyebrow:'Design',
+    lede:'A clear plan before a single stone is moved.',
+    img:'https://www.aaagardens.com.au/wp-content/uploads/2025/12/aaa-garden-services-perth_4-768x432.webp?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80',
+    body:'We begin with the house, the aspect and how you actually live. Levels are resolved first — then living spaces, movement, planting and the long view. You receive drawings you can read, a materials palette and a cost you can trust before construction starts.',
+    include:['Site measure and photographic survey','Concept plan and spatial layout','Levels, drainage and set-out intent','Materials and planting direction','Staged costing aligned to the drawing','Council guidance where required'],
+    approach:'Most Perth blocks hide their problems in the levels. We spend longer on the ground than on the computer, then draw only what we would be happy to build.'
+  },
+  'garden-design': {
+    title:'Garden Design',
+    eyebrow:'Planting',
+    lede:'Structure first. Colour second. Survival always.',
+    img:'https://sunset.com/wp-content/uploads/the-food-forward-garden-raised-beds-border-christian-douglas-design-pc-sasha-gulish.jpg?auto=format&fit=crop&w=2000&q=80',
+    side:'https://sunset.com/wp-content/uploads/the-food-forward-garden-raised-beds-border-christian-douglas-design-pc-sasha-gulish.jpg?auto=format&fit=crop&w=900&q=80',
+    body:'A Dawson garden is composed, not collected. We work with native and climate-fit species, evergreen structure and a restrained seasonal palette so the garden holds together in February as well as in spring.',
+    include:['Planting plans and schedules','Soil improvement specification','Feature trees and screening strategy','Seasonal colour without clutter','Establishment and watering notes','Staged planting if the budget asks'],
+    approach:'We specify plants we have watched survive Perth summers. If it only looks good in a nursery pot, it does not make the list.'
+  },
+  'landscaping-construction': {
+    title:'Landscaping Construction',
+    eyebrow:'Build',
+    lede:'The drawing, made real — by the people who drew it.',
+    img:'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
+    body:'Our construction crews stay on the job from set-out to handover. Earthworks, structure, surfaces, irrigation and planting are programmed as one sequence, so the site stays tidy and the finishes match the intent.',
+    include:['Full site set-out and protection','Earthworks and drainage','Hardscape and structures','Irrigation rough-in and finish','Planting and lawn','Handover pack and walk-through'],
+    approach:'We do not subcontract the parts that decide whether a garden lasts. Supervision is daily. Jake still walks every major job.'
+  },
+  'paving': {
+    title:'Paving & Outdoor Areas',
+    eyebrow:'Hardscape',
+    lede:'Ground that is a pleasure to walk on, and built for WA.',
+    img:'https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80',
+    body:'Terraces, paths, pool surrounds and driveways in limestone, granite, porcelain, brick and exposed aggregate. Falls are correct, edges are considered, and the surface is chosen for heat, salt and the way it sits with the house.',
+    include:['Base preparation and compaction','Edging and restraint','Stone, porcelain or concrete finishes','Steps, landings and transitions','Sealing where specified','Coordination with pool and house levels'],
+    approach:'Paving fails in the base, not the tile. We spend the money where you will never see it — and you will feel it in ten years.'
+  },
+  'retaining-walls': {
+    title:'Retaining Walls',
+    eyebrow:'Structure',
+    lede:'Useable ground, clean lines, engineering that sleeps at night.',
+    img:'https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80',
+    body:'Limestone, interlocking block and sleeper walls designed for Perth soils and, where required, certified. We treat a wall as architecture — a plane that holds the garden, not a leftover from the cut.',
+    include:['Level survey and engineering where required','Drainage behind the wall','Limestone, block or sleeper systems','Cap details and integration with paving','Council drawings on request','Warranty on workmanship'],
+    approach:'A wall that moves is a wall that was rushed. We drain it, found it and finish it as if the house depended on it — because it often does.'
+  },
+  'lawn-planting': {
+    title:'Lawn & Planting',
+    eyebrow:'Softscape',
+    lede:'Green that belongs to this climate.',
+    img:'https://www.familyhandyman.com/wp-content/uploads/2021/03/lawn-stryper-via-amazon-e1652455813357.jpg?auto=format&fit=crop&w=2000&q=80',
+    side:'https://www.familyhandyman.com/wp-content/uploads/2021/03/lawn-stryper-via-amazon-e1652455813357.jpg?auto=format&fit=crop&w=900&q=80',
+    body:'New lawns on properly prepared ground. Garden beds with soil that plants can actually live in. Trees placed for the house they will one day shade.',
+    include:['Soil testing and improvement','Instant or seeded lawn','Garden bed construction','Tree supply and planting','Mulch and establishment water','Aftercare guidance'],
+    approach:'We would rather plant fewer things well than fill a bed to make handover photographs look busy.'
+  },
+  'irrigation': {
+    title:'Irrigation & Maintenance',
+    eyebrow:'Care',
+    lede:'Water where it is needed. A garden that stays as it was built.',
+    img:'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80',
+    body:'Drip and spray systems designed for scheme water or bore, zoned for lawn, beds and pots. Maintenance programmes for clients who want the original team back each season.',
+    include:['Irrigation design and install','Controller setup and seasonal schedules','Bore and scheme integration','Quarterly or monthly garden care','Pruning, feed and reset','Priority call-outs for Dawson gardens'],
+    approach:'The first summer decides whether a garden succeeds. We stay involved through it.'
+  },
+  'commercial': {
+    title:'Commercial Landscaping',
+    eyebrow:'Commercial',
+    lede:'Programme, presentation and landscapes that take a hiding.',
+    img:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80',
+    side:'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
+    body:'Display villages, hospitality terraces, strata commons and workplace landscapes. We work to a builder’s programme without dropping the standard we hold on private homes.',
+    include:['Tender and design assist','Construction to programme','Public-domain durable finishes','Establishment maintenance','Strata and facilities handover','Ongoing care contracts'],
+    approach:'Commercial work is won on reliability. We show up when the Gantt chart says we will, and the landscape still looks like ours.'
+  }
+};
+
+const projects = {
+  'cottesloe-retreat': {
+    title:'Coastal Garden Retreat', loc:'Cottesloe', cat:'pools', type:'Residential · Pool landscape',
+    year:'2024', size:'620 m²', duration:'9 weeks',
+    img:'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2000&q=80',
+    body:'A 1960s Cottesloe house with a tired lawn and a pool that sat apart from the living spaces. We dropped a limestone terrace to water level, screened the street with coastal rosemary and woollybush, and rebuilt the rear as a sequence of shade, water and fire.',
+    result:'The family now enters the garden from the kitchen, not the laundry. Salt-tolerant planting has held through two summers with bore-only watering.',
+    gallery:[
+      'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'dalkeith-courtyard': {
+    title:'Limestone Courtyard', loc:'Dalkeith', cat:'paving', type:'Residential · Courtyard',
+    year:'2024', size:'180 m²', duration:'5 weeks',
+    img:'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=80',
+    body:'A walled courtyard behind a new build that needed to feel older than the house. Recycled limestone, a single olive, and a water rill along the northern wall.',
+    result:'An outdoor room used year-round. The limestone already looks settled.',
+    gallery:[
+      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'claremont-family': {
+    title:'Family Lawn & Terrace', loc:'Claremont', cat:'gardens', type:'Residential · Family garden',
+    year:'2023', size:'540 m²', duration:'8 weeks',
+    img:'https://i.pinimg.com/736x/14/1c/55/141c55bef6e4344cccafb6ed6eff67b9.jpg?auto=format&fit=crop&w=1800&q=80',
+    body:'Parents wanted a proper lawn, a terrace that seats twelve, and planting the kids could not destroy in an afternoon. We regraded the fall away from the house, laid premium couch and built a brick terrace on axis with the kitchen.',
+    result:'A garden that takes a cricket ball and a dinner party on the same Saturday.',
+    gallery:[
+      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'applecross-pool': {
+    title:'Pool Landscape', loc:'Applecross', cat:'pools', type:'Residential · Pool & paving',
+    year:'2024', size:'410 m²', duration:'7 weeks',
+    img:'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=80',
+    body:'New pool, existing house. We set the coping to the internal floor level, wrapped the water in pale granite and planted a simple dark hedge to hold the river light.',
+    result:'The pool now belongs to the living room. Night lighting is low and warm — no “sports field” LEDs.',
+    gallery:[
+      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'subiacolane': {
+    title:'Town Garden', loc:'Subiaco', cat:'gardens', type:'Residential · Compact garden',
+    year:'2023', size:'95 m²', duration:'4 weeks',
+    img:'https://www.astekyork.co.uk/wp-content/uploads/2026/05/029-C0491-AL-scaled.jpg?auto=format&fit=crop&w=1800&q=80',
+    body:'A workers’ cottage with a lane frontage and almost no soil. Raised beds, a single small tree and a brick path that borrows width from next door’s greenery.',
+    result:'Proof that a Dawson garden does not need a western-suburb acreage.',
+    gallery:[
+      'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'floreat-walls': {
+    title:'Stepped Limestone Garden', loc:'Floreat', cat:'retaining', type:'Residential · Retaining & garden',
+    year:'2023', size:'480 m²', duration:'10 weeks',
+    img:'https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=1800&q=80',
+    body:'A steep rear block that had never been usable. Three limestone terraces, hidden drainage and a lawn on the middle level that finally sits flat.',
+    result:'Two extra rooms of garden, and a wall the neighbours now ask about.',
+    gallery:[
+      'https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'southperth-display': {
+    title:'Display Village Commons', loc:'South Perth', cat:'commercial', type:'Commercial · Display landscape',
+    year:'2024', size:'1,200 m²', duration:'12 weeks',
+    img:'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=80',
+    body:'Entry landscape and shared lawns for a riverfront display village. Built to a builder’s programme, planted for instant presence and designed to survive three years of foot traffic.',
+    result:'Handed over on the Friday they asked for. Still maintained by Dawson.',
+    gallery:[
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdbc?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=800&q=80'
+    ]
+  },
+  'citybeach-drive': {
+    title:'Coastal Drive & Entry', loc:'City Beach', cat:'paving', type:'Residential · Driveway & entry',
+    year:'2024', size:'260 m²', duration:'6 weeks',
+    img:'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1800&q=80',
+    body:'A steep, salt-exposed driveway rebuilt in exposed aggregate with limestone walls and a simple native verge that the council actually approved.',
+    result:'Cars no longer scrape. The entry finally matches the house.',
+    gallery:[
+      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80',
+      'https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=800&q=80'
+    ]
+  }
+};
+
+const articles = {
+  natives: {
+    cat:'Planting', title:'Native plants that thrive on almost no water',
+    meta:'Insights · 6 min read · Perth',
+    img:'https://www.housedigest.com/img/gallery/15-drought-resistant-plants-that-will-thrive-without-much-water/l-intro-1629380383.jpg?auto=format&fit=crop&w=1600&q=80',
+    body:`<p>Perth gardens fail in March, not in July. The plants that still look composed at the end of summer are the ones we keep specifying — and they are almost always local, or close to it.</p>
+    <h2>Structure before colour</h2>
+    <p>We start with evergreen bones: coastal rosemary, woollybush, dwarf sugar gums where space allows, and Westringia clipped into loose hedges rather than lollipops. Colour is a guest, not the host.</p>
+    <h2>A short list we trust</h2>
+    <ul>
+      <li>Westringia fruticosa — the hardest-working hedge on the coast</li>
+      <li>Adenanthos sericeus — woollybush, for movement and a silver read</li>
+      <li>Anigozanthos — kangaroo paw, used sparingly, replaced when it fades</li>
+      <li>Eremophila nivea — grey, architectural, unbothered by heat</li>
+      <li>Hakea laurina — a small tree that earns its keep in winter</li>
+    </ul>
+    <p>None of these need a weekly hose if the soil is right and the first summer is managed. That is the real work — not the plant list.</p>`
+  },
+  alfresco: {
+    cat:'Design', title:'The outdoor room: designing for nine months of alfresco',
+    meta:'Insights · 5 min read · Living',
+    img:'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=80',
+    body:`<p>Perth does not need a “deck”. It needs a room without walls that works from September to May — shade at noon, sun at five, and a place to put a glass down.</p>
+    <h2>Floor, ceiling, edge</h2>
+    <p>We treat every terrace as architecture. A finished floor (not leftover paving), a ceiling of pergola, tree or eave, and an edge that holds you in the space. Get those three right and the furniture almost does not matter.</p>
+    <p>Orientation is everything. A west-facing slab with no shade is a liability by November. We would rather reduce the paved area and plant a tree that will be magnificent in eight years.</p>`
+  },
+  pavingguide: {
+    cat:'Materials', title:'Limestone, granite or porcelain? A Perth paving guide',
+    meta:'Insights · 7 min read · Hardscape',
+    img:'https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=1600&q=80',
+    body:`<p>The right paving in Perth is the one that stays cool enough to walk on, does not glare, and still looks like itself after ten summers of UV.</p>
+    <h2>Limestone</h2>
+    <p>Local, warm, and honest next to older houses. It wears. That is the point. Seal it if you must; we often do not, except around barbecues.</p>
+    <h2>Granite</h2>
+    <p>For contemporary work and pool surrounds. Choose a finish that is not a skating rink when wet, and a colour that does not cook the feet.</p>
+    <h2>Porcelain</h2>
+    <p>Stable, precise, and useful when the interior floor continues outside. The base still has to be perfect — porcelain forgives nothing in the set-out.</p>`
+  },
+  walls: {
+    cat:'Construction', title:'What a retaining wall actually costs in WA',
+    meta:'Insights · 6 min read · Structure',
+    img:'https://images.unsplash.com/photo-1591825729269-caeb344f6df2?auto=format&fit=crop&w=1600&q=80',
+    body:`<p>The number people remember is the face metre rate. The number that matters is drainage, engineering and access.</p>
+    <p>A low limestone garden wall on open ground is one conversation. A 1.8-metre engineered wall on a sand ridge with no side access is another. We would rather lose a job at quote stage than win it with a number that cannot build the wall properly.</p>
+    <h2>What changes the price</h2>
+    <ul>
+      <li>Height and surcharge (a driveway above the wall is not free)</li>
+      <li>Soil and water — always water</li>
+      <li>Whether the council wants drawings</li>
+      <li>Whether a machine can reach the line</li>
+    </ul>
+    <p>Ask for the drainage detail on the quote. If it is missing, keep walking.</p>`
+  }
+};
+
+/* Routing */
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const el = document.getElementById('page-'+id);
+  if(el) el.classList.add('active');
+  document.querySelectorAll('[data-nav]').forEach(a=>{
+    a.classList.toggle('active', a.getAttribute('data-nav')===id);
+  });
+  window.scrollTo({top:0,behavior:'instant' in window ? 'instant' : 'auto'});
+  closeMenu();
+  requestAnimationFrame(observeReveal);
+}
+
+function parseHash(){
+  const h = (location.hash||'#home').slice(1);
+  if(h.startsWith('service/')){ renderService(h.split('/')[1]); return; }
+  if(h.startsWith('project/')){ renderProject(h.split('/')[1]); return; }
+  if(h.startsWith('article/')){ renderArticle(h.split('/')[1]); return; }
+  const known = ['home','services','projects','about','areas','contact','blog','privacy','terms','service-detail','project-detail','article'];
+  showPage(known.includes(h)?h:'home');
+}
+
+window.addEventListener('hashchange', parseHash);
+document.addEventListener('click', e=>{
+  const nav = e.target.closest('[data-nav]');
+  if(nav){
+    const page = nav.getAttribute('data-nav');
+    if(['privacy','terms'].includes(page) || true){
+      e.preventDefault();
+      location.hash = page;
+    }
+  }
+  const svc = e.target.closest('[data-service]');
+  if(svc){ e.preventDefault(); location.hash = 'service/'+svc.getAttribute('data-service'); }
+  const proj = e.target.closest('[data-project]');
+  if(proj){ e.preventDefault(); location.hash = 'project/'+proj.getAttribute('data-project'); }
+  const art = e.target.closest('[data-article]');
+  if(art){ e.preventDefault(); location.hash = 'article/'+art.getAttribute('data-article'); }
+});
+
+function renderService(slug){
+  const s = services[slug]; if(!s){ showPage('services'); return; }
+  document.getElementById('sdTitle').textContent = s.title;
+  document.getElementById('sdEyebrow').textContent = s.eyebrow;
+  document.getElementById('sdLede').textContent = s.lede;
+  document.getElementById('sdBody').textContent = s.body;
+  document.getElementById('sdApproach').textContent = s.approach;
+  document.getElementById('sdHeroBg').style.backgroundImage = `url('${s.img}')`;
+  document.getElementById('sdSideImg').src = s.side;
+  document.getElementById('sdInclude').innerHTML = s.include.map(i=>`<li>${i}</li>`).join('');
+  showPage('service-detail');
+}
+
+function renderProject(slug){
+  const p = projects[slug]; if(!p){ showPage('projects'); return; }
+  document.getElementById('pdHero').src = p.img;
+  document.getElementById('pdLoc').textContent = p.loc + ' · ' + p.type;
+  document.getElementById('pdTitle').textContent = p.title;
+  document.getElementById('pdBody').textContent = p.body;
+  document.getElementById('pdResult').innerHTML = '<strong style="color:var(--olive)">The result. </strong>'+p.result;
+  document.getElementById('pdMeta').innerHTML = `
+    <div><strong>Suburb</strong>${p.loc}</div>
+    <div><strong>Year</strong>${p.year}</div>
+    <div><strong>Size</strong>${p.size}</div>
+    <div><strong>Build</strong>${p.duration}</div>`;
+  document.getElementById('pdGallery').innerHTML = p.gallery.map((g,i)=>`<img class="g${i+1}" src="${g}" alt="${p.title}">`).join('');
+  showPage('project-detail');
+}
+
+function renderArticle(slug){
+  const a = articles[slug]; if(!a){ showPage('blog'); return; }
+  document.getElementById('artCat').textContent = a.cat;
+  document.getElementById('artTitle').textContent = a.title;
+  document.getElementById('artMeta').textContent = a.meta;
+  document.getElementById('artHero').src = a.img;
+  document.getElementById('artBody').innerHTML = a.body;
+  showPage('article');
+}
+
+function renderProjGrid(filter='all'){
+  const grid = document.getElementById('projGrid');
+  grid.innerHTML = Object.entries(projects).filter(([,p])=>filter==='all'||p.cat===filter).map(([id,p])=>`
+    <article class="proj-item" data-project="${id}">
+      <div class="img-wrap">
+        <span class="tag">${p.loc}</span>
+        <img src="${p.img}" alt="${p.title}">
+      </div>
+      <div class="meta">${p.type}</div>
+      <h3>${p.title}</h3>
+    </article>`).join('');
+}
+renderProjGrid();
+document.getElementById('projFilters').addEventListener('click', e=>{
+  const btn = e.target.closest('.filter-btn'); if(!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProjGrid(btn.dataset.filter);
+});
+
+document.getElementById('blogGrid').innerHTML = Object.entries(articles).filter(([k])=>k!=='natives').map(([id,a])=>`
+  <article class="blog-card" data-article="${id}">
+    <img src="${a.img}" alt="${a.title}">
+    <div class="cat">${a.cat}</div>
+    <h3>${a.title}</h3>
+    <p>${a.meta}</p>
+  </article>`).join('');
+
+/* Menu */
+const menuToggle = document.getElementById('menuToggle');
+const mobileNav = document.getElementById('mobileNav');
+function closeMenu(){ mobileNav.classList.remove('open'); menuToggle.classList.remove('open'); document.body.style.overflow=''; }
+menuToggle.addEventListener('click', ()=>{
+  const open = mobileNav.classList.toggle('open');
+  menuToggle.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+
+/* FAQ */
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    const item = btn.parentElement;
+    const open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open) item.classList.add('open');
+  });
+});
+
+/* Forms */
+document.querySelectorAll('.quote-form').forEach(form=>{
+  form.addEventListener('submit', e=>{
+    e.preventDefault();
+    form.querySelector('.form-grid').style.display='none';
+    form.querySelector('.form-success').classList.add('show');
+  });
+});
+
+/* Before / After */
+(function(){
+  const slider = document.getElementById('baSlider');
+  const clip = document.getElementById('baClip');
+  const handle = document.getElementById('baHandle');
+  if(!slider) return;
+  let dragging = false;
+  function setPos(clientX){
+    const r = slider.getBoundingClientRect();
+    let x = (clientX - r.left) / r.width;
+    x = Math.max(0.08, Math.min(0.92, x));
+    clip.style.width = (x*100)+'%';
+    handle.style.left = (x*100)+'%';
+  }
+  slider.addEventListener('pointerdown', e=>{ dragging=true; slider.setPointerCapture(e.pointerId); setPos(e.clientX); });
+  slider.addEventListener('pointermove', e=>{ if(dragging) setPos(e.clientX); });
+  slider.addEventListener('pointerup', ()=> dragging=false);
+  slider.addEventListener('pointerleave', ()=> dragging=false);
+})();
+
+/* Reveal */
+function observeReveal(){
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.page.active .reveal').forEach(el=>{ el.classList.remove('in'); io.observe(el); });
+}
+observeReveal();
+parseHash();
+</script>
+</body>
+</html>
